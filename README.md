@@ -52,22 +52,16 @@ const rodrigo = {
 <h2 align="center">📊 GitHub Stats</h2>
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=erredev-JS&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1528&title_color=f4cd7c&icon_color=9d7cd8&text_color=c0caf5&rank_icon=github" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=erredev-JS&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1528&title_color=f4cd7c&text_color=c0caf5" />
-</div>
-
-<div align="center">
   <img src="https://streak-stats.demolab.com?user=erredev-JS&theme=tokyonight&hide_border=true&background=1a1528&ring=9D7CD8&fire=F4CD7C&currStreakLabel=F4CD7C&sideLabels=C0CAF5&dates=7A6E9C" />
+  <br>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=erredev-JS&theme=tokyonight" />
+  <br>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=erredev-JS&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=erredev-JS&theme=tokyonight" />
+  <br>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=erredev-JS&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=erredev-JS&theme=tokyonight&utcOffset=-3" />
 </div>
-
-<details align="center">
-  <summary><samp><b>✨ More stats</b></samp></summary>
-  <br>
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=erredev-JS&theme=tokyonight" />
-  <br>
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=erredev-JS&theme=tokyonight" />
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=erredev-JS&theme=tokyonight&utcOffset=-3" />
-</details>
 
 <br>
 
@@ -75,7 +69,7 @@ const rodrigo = {
 <h2 align="center">📈 Contribution Graph</h2>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=erredev-JS&bg_color=1a1528&color=c0caf5&line=9d7cd8&point=f4cd7c&area=true&area_color=5b3a8c&hide_border=true&custom_title=Rodrigo's%20Contribution%20Graph" />
+  <img width="100%" src="https://ghchart.rshah.org/9d7cd8/erredev-JS" alt="Contribution chart" />
 </div>
 
 <br>
