@@ -43,9 +43,12 @@ const rodrigo = {
 <h2 align="center">🛠️ Tech Stack</h2>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,html,css,bootstrap,nodejs,python,java,postgres,git,github,vscode&perline=11&theme=dark" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,html,css,bootstrap,nodejs&theme=dark" />
+    <br>
+    <img src="https://skillicons.dev/icons?i=java,python,postgres,git,github,vscode&theme=dark" />
+  </a>
 </div>
-
 <br>
 
 <!-- ═══════════════════════  STATS  ═══════════════════════ -->
