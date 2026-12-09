@@ -79,10 +79,8 @@ const rodrigo = {
 
 <div align="center">
   <!-- Reemplazá los TU_... con tus datos reales -->
-  <a href="mailto:TU_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Gmail-5b3a8c?style=for-the-badge&logo=gmail&logoColor=f4cd7c" /></a>
-  <a href="https://www.linkedin.com/in/TU_USUARIO/"><img src="https://img.shields.io/badge/LinkedIn-5b3a8c?style=for-the-badge&logo=linkedin&logoColor=f4cd7c" /></a>
-  <a href="https://www.instagram.com/TU_USUARIO/"><img src="https://img.shields.io/badge/Instagram-5b3a8c?style=for-the-badge&logo=instagram&logoColor=f4cd7c" /></a>
-  <a href="https://discord.com/users/TU_ID"><img src="https://img.shields.io/badge/Discord-5b3a8c?style=for-the-badge&logo=discord&logoColor=f4cd7c" /></a>
+  <a href="mailto:rodrigozapata968@gmail.com"><img src="https://img.shields.io/badge/Gmail-5b3a8c?style=for-the-badge&logo=gmail&logoColor=f4cd7c" /></a>
+  <a href="[https://www.linkedin.com/in/TU_USUARIO/](https://www.linkedin.com/in/rodrigo-zapata-280ab4214/)"><img src="https://img.shields.io/badge/LinkedIn-5b3a8c?style=for-the-badge&logo=linkedin&logoColor=f4cd7c" /></a>
 </div>
 
 <br>
